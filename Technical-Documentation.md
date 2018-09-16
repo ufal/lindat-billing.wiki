@@ -50,7 +50,7 @@ The respective component folders contain a *.ts* file with the code, an *.html* 
 - **navigation_bar** - Top navigation bar.
 - **register** - Page to register new account.
 - **service-pricing** - Page with service pricing and related logic.
-- **users** - Page with data of user accesses to the services.
+- **users** - Page with data of user accesses to the services. The idea is to have for the customer not an input field, but a dropdown menu with his IPs/tokens as items. However, I failed to make such a menu with dynamically loaded items to work.
 
 ### directives
 
