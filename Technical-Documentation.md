@@ -38,7 +38,44 @@ Routes for the application.
 
 # Client
 
+The client is written in Angular 2 and mostly contained in the **/src/app** folder.
 
+### components
+The respective component folders contain a *.ts* file with the code, an *.html* file with the related html and a *.css* file with the styling.
+
+- **accounts-management** - Managing accounts. Adding IP is disabled on purpose (jm), reporting works and changing password is not yet implemented.
+- **home** - Home page showing logins.
+- **info-box** - Two versions - one for admin, one for customer.
+- **login** - Login and authentication.
+- **navigation_bar** - Top navigation bar.
+- **register** - Page to register new account.
+- **service-pricing** - Page with service pricing and related logic.
+- **users** - Page with data of user accesses to the services.
+
+### directives
+
+- **alert** - Introduces a top-page alert banner that can either show warnings or errors.
+
+### guards
+
+- **auth** - Authentication.
+
+### models
+
+- **user** - The user data model.
+
+### services
+
+Services providing data from backend to frontend and between components.
+
+- **account-data** - Information about accounts.
+- **alert** - Serving data to the alert component.
+- **authentication** - Authentication of user (done via jwt token in local storage). Token also contains information whether the user is an admin.
+- **basic-info** - Provides admin info-box contents.
+- **home-data** - Data about logins for the *home* page.
+- **logger** - Logging frontend events in backend.
+- **pricing** - Pricing getter and setter.
+- **user-data** - Provides data about service usage of the user.
 
 # Database
 ID_U and ID_L are automatically and gradually assigned to new users / logs. ID_S is pre-defined in a .json file since the names of all services provided are known.
