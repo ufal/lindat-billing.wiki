@@ -120,3 +120,7 @@ User *username* will pay according to the *pricing*. New pricing can be added wi
 # Testing
 
 For some parts of the application there are unit tests in **test/test.js**. Some of those work, but those operating with the database will likely fail on new setup. Also, they are all disabled when the app is run in *travis*. There was an unsuccessful attempt to do unit testing also on frontend.
+
+# Notes
+
+Although being mentioned throughout the documentation, the app does not support the usage of tokens (embedded in the service request) in any way. It is prepared to do so, though. Upon knowing how will such tokens look like, a table can be added to the database and whenever IPs are fetched for user, his tokens would be fetched, too. The rest of the functionality should be ready for this.
