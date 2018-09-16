@@ -4,7 +4,7 @@ In this document, the word *client* will refer to the frontend, while the differ
 Each file should contain a short summary of its content and purpose.
 
 
-## Directory contents
+## Repository Contents
 
 - *server * – Contains the server side of the app.
 - *settings* – A mixture of backend settings – database setup file, default pricing for services, backend configuration.
