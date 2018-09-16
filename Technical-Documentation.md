@@ -79,3 +79,7 @@ Columns: username (string, PK), pricing (json)
 
 User *username* will pay according to the *pricing*. New pricing can be added with the *new-pricing-entry.sh* script, where the default values for a new entry can be set.
 
+
+# Testing
+
+For some parts of the application there are unit tests in **test/test.js**. Some of those work, but those operating with the database will likely fail on new setup. Also, they are all disabled when the app is run in *travis*. There was an unsuccessful attempt to do unit testing also on frontend.
