@@ -1,3 +1,5 @@
+## Notes 
+
 In this document, the word *client* will refer to the frontend, while the different frontend functionality will be refered to as *admin* for administrators and *customer* for non-admin users. The word *user* will refer to both of them.
 
 
