@@ -2,9 +2,39 @@ This page describes the technical aspect of the project. It does not go into det
 
 # Server
 
-The backend of the app is written in node.js
+The backend of the app is written in node.js.
 
+- **app** is the core; sets the routes, cors, paths, ...
+- **database** handles all the database queries.
+- **logger** makes logging nicer.
+- **notifier** is a base for future expansion of the service. It should send emails to admins whenever there is a problem of any sort - overuse of services, too many new users, ... [not yet implemented]
+- **tools** include functions checking for validity of some objects.
 
+### bin
+
+**www** is the entry point into the appliacation.
+
+### log_management
+
+This directory contains file used to deal with logs. **manage-logs** contains the main logic - it reads the directory with logs, uses **parser** to parse them and sets **tail** to watch if they changed. **log-info** handles setters and getters for the **log-files.json**, which contains information about how much of the log files has already been read. The **services.json** contains the translation between service names and indices.
+
+There has been some issues with the log-info functions being called twice instead of once in some cases, which typically was not a problem (but it is worth mentioning). 
+
+Initially, manage-logs had a *checkContent* method that was supposed to examine the files to be valid logs, but that part is not used at the moment and likely the code is obsolete.
+
+Parser uses two methods to parse, depending if it is a whole file (reading line by line) or a string (splitting on \n and then going 'line by line'). This part could likely be unified.
+
+### public
+
+Not really used; space for public stuff.
+
+### routes
+Routes for the application. 
+- **login** takes care of authentication, working with the *Home* page and adding new user. 
+- **users** handle the _Data_ page and most of communication with the database; also in terms of adding new IPs and other content. The idea was 'all the user-related operations', but now clearly that should be split into multiple files. 
+- **pricing** takes care of requests on pricing and changes done to it.
+- **Other** serves for all the really important things :))
+- **logging** simply handles logging of frontend in backend terminal/file.
 
 # Client
 
