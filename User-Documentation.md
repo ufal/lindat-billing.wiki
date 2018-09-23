@@ -6,7 +6,7 @@ For the client side, a user must log in. He can also register and then log in. A
 - Info-box – Multiple info: for now username, version, status, time when the server was started, admin status.
 - Home – Overview of logins (all users).
 - Data – Overview of info extracted from access.log. Time period can be specified. It is grouped by services (expandable) and shows the total price per service. Admin can display data for any customer; if left blank, it shows data for all customers.
-- Accounts – Overview of customers. Shows account names expandable to display Ips/tokens, too.
+- Accounts – Overview of customers (= non-admin!). Shows account names expandable to display Ips/tokens, too.
 - Pricing – Adjustable per-unit pricing of services. The unit is set same for everyone, but price should be customizable for each customer individually [not yet implemented]. Other missing things are adding an IP/token or a user; all can be achieved via accessing directly the database.
 
 
